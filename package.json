@@ -1,0 +1,19 @@
+{
+  "name": "openmemory",
+  "version": "1.0.0",
+  "description": "Shared memory MCP server for AI CLI tools (Claude Code, Gemini CLI, Codex)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "better-sqlite3": "^9.6.0",
+    "express": "^4.19.0",
+    "zod": "^3.23.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
